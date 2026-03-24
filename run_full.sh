@@ -1,0 +1,23 @@
+python3 /home/lty/code_my/ch4-Bspline/bspline_smooth_full.py \
+  --pred_file "/home/lty/code_my/ch4-Bspline/data/052410/keyframe_localization.txt" \
+  --stats_file "/home/lty/code_my/ch4-Bspline/data/052410/keyframe_pnp_match_stats.txt" \
+  --gt_file "/home/lty/paper/results/052410/traj0603(3d)/gt(3d)_minus8.txt" \
+  --output_dir "/home/lty/code_my/ch4-Bspline/outputs/052410_full" \
+  --outlier_filter \
+  --warmup 10 \
+  --hist_window 30 \
+  --abs_thresh 6.0 \
+  --rel_factor 4.0 \
+  --k_pred 3 \
+  --use_confidence_weight \
+  --alpha_inliers 0.7 \
+  --alpha_error 0.3 \
+  --confidence_power 2.0 \
+  --low_conf_percentile 40 \
+  --denoise_strength 0.7 \
+  --selection_mode pareto_smooth \
+  --error_tolerance 0.05 \
+  --smoothness_weight 0.4 \
+  --best_accuracy \
+  --save_weights \
+  --save_error

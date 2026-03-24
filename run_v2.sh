@@ -1,0 +1,14 @@
+python3 /home/lty/code_my/ch4-Bspline/bspline_smooth_v2.py \
+  --pred_file "/home/lty/code_my/ch4-Bspline/data/052410/keyframe_localization.txt" \
+  --stats_file "/home/lty/code_my/ch4-Bspline/data/052410/keyframe_pnp_match_stats.txt" \
+  --gt_file "/home/lty/paper/results/052410/traj0603(3d)/gt(3d)_minus8.txt" \
+  --output_dir "/home/lty/code_my/ch4-Bspline/outputs/052410_v2" \
+  --alpha_inliers 0.7 \
+  --alpha_error 0.3 \
+  --confidence_power 2.8 \
+  --low_conf_percentile 40 \
+  --denoise_strength 0.7 \
+  --s_candidates "0.001,0.003,0.01,0.03,0.1,0.3,1.0,3.0" \
+  --save_weights \
+  --save_error \
+  --auto_tune

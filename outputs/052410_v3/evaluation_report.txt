@@ -1,0 +1,44 @@
+-------------------------------------
+keyframe_localization.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 17.2452 m
+Min error: 0.4119 m
+Mean error: 3.1883 m
+RMSE: 4.1894 m
+Std: 2.7176 m
+
+-------------------------------------
+keyframe_localization_bspline_s0.01_k3.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 15.0872 m
+Min error: 0.3730 m
+Mean error: 3.0488 m
+RMSE: 3.9832 m
+Std: 2.5634 m
+
+-------------------------------------
+keyframe_localization_bspline_s0.03_k3.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 11.3743 m
+Min error: 0.3299 m
+Mean error: 3.0751 m
+RMSE: 3.7804 m
+Std: 2.1990 m
+
+-------------------------------------
+keyframe_localization_bspline_weighted_s0.03_k3.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 12.4004 m
+Min error: 0.4171 m
+Mean error: 2.9464 m
+RMSE: 3.6537 m
+Std: 2.1606 m
+
+-------------------------------------
+keyframe_localization_bspline_v3_weighted_s0.03_k3.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 10.1720 m
+Min error: 0.3699 m
+Mean error: 2.7711 m
+RMSE: 3.3489 m
+Std: 1.8805 m

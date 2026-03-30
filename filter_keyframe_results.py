@@ -63,7 +63,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="按关键帧 Frame ID 从定位结果中筛选对应行并保存。")
     parser.add_argument(
         "--loc_file",
-        default="/home/lty/paper/results/052410/dsmpnp3d.txt",
+        default="/home/lty/paper/results/052410/dempnp3d.txt",
         help="原始定位结果文件，每行格式: x y z",
     )
     parser.add_argument(
@@ -73,7 +73,7 @@ def main() -> None:
     )
     parser.add_argument(
         "--output_file",
-        default="/home/lty/code_my/ch4-Bspline/data/052410/keyframe_localization.txt",
+        default="/home/lty/code_my/ch4-Bspline/data/052410/dem_keyframe_localization.txt",
         help="筛选结果输出文件",
     )
     args = parser.parse_args()

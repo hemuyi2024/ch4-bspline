@@ -1,6 +1,6 @@
 """
 3D 轨迹可视化：格式与配色参考 ch4/generate3d_scripts/052410/plot_3d_traj.py（matplotlib 3D）。
-三条轨迹：真值、ElevPnP 原始、B 样条平滑（B-spline 起点与 ElevPnP 对齐，与参考中 SLAM/Proposed 对齐方式一致）。
+三条轨迹：真值、ElevPnP 原始、B 样条平滑（绘图时将 ElevPnP 与 B-spline 整体平移，使各自起点与真值起点重合）。
 """
 import argparse
 import os
@@ -48,9 +48,10 @@ def plot_trajectories(
         x, y, z = load_trajectory(fp)
         trajectories.append((x, y, z))
 
-    # 对齐 B-spline（第 3 条）到 ElevPnP（第 2 条）起点，与参考中对 idx 2,3 的处理一致
-    elevpnp_xyz = trajectories[1]
-    trajectories[2] = align_trajectories(elevpnp_xyz, trajectories[2])
+    # 真值保持绝对坐标；其余轨迹平移，使起点与真值起点一致（便于对比形状与漂移）
+    gt_xyz = trajectories[0]
+    for i in range(1, len(trajectories)):
+        trajectories[i] = align_trajectories(gt_xyz, trajectories[i])
 
     all_x, all_y, all_z = [], [], []
     for x, y, z in trajectories:

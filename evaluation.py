@@ -41,20 +41,21 @@ def compute_metrics(est, gt, use_3d=False):
         "Max error":  np.max(errors),
         "Min error":  np.min(errors),
         "Mean error": np.mean(errors),
+        "Median error": np.median(errors),
         "RMSE":       np.sqrt(np.mean(errors ** 2)),
-        "Std":        np.std(errors)
+        "Std":        np.std(errors),
     }
     return metrics
 
 
 def format_metrics_text(name, metrics_2d=None, metrics_3d=None):
     lines = []
-    # if metrics_2d is not None:
-    #     lines.append("\n-------------------------------------")
-    #     lines.append(f"{name} — 2D 误差 (x,y)")
-    #     lines.append("-------------------------------------")
-    #     for k, v in metrics_2d.items():
-    #         lines.append(f"{k}: {v:.4f} m")
+    if metrics_2d is not None:
+        lines.append("\n-------------------------------------")
+        lines.append(f"{name} — 2D 误差 (x,y)")
+        lines.append("-------------------------------------")
+        for k, v in metrics_2d.items():
+            lines.append(f"{k}: {v:.4f} m")
 
     if metrics_3d is not None:
         lines.append("\n-------------------------------------")

@@ -8,6 +8,15 @@ RMSE: 4.1894 m
 Std: 2.7176 m
 
 -------------------------------------
+dem_keyframe_localization.txt — 3D 误差 (x,y,z)
+-------------------------------------
+Max error: 183.0506 m
+Min error: 3.6085 m
+Mean error: 34.0708 m
+RMSE: 47.7358 m
+Std: 33.4348 m
+
+-------------------------------------
 keyframe_localization_bspline_s0.01_k3.txt — 3D 误差 (x,y,z)
 -------------------------------------
 Max error: 15.0872 m
